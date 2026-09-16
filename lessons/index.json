@@ -185,6 +185,20 @@
     "en",
     "es"
    ]
+  },
+  {
+   "id": "u12",
+   "module": "Home, Work & Grammar",
+   "moduleEs": "Casa, Trabajo y Gramática",
+   "title": "Old Malta",
+   "titleEs": "La Malta Antigua",
+   "subtitle": "Old shops, old ways of getting around, and talking about the past",
+   "subtitleEs": "Tiendas antiguas, transporte de antes y cómo hablar del pasado",
+   "icon": "🏺",
+   "languages": [
+    "en",
+    "es"
+   ]
   }
  ],
  "packOrder": [

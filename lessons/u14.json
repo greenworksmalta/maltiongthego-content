@@ -20,7 +20,7 @@
           "mt": "lejlet il-Milied",
           "en": "Christmas Eve",
           "icon": "🌙",
-          "note": "Lejlet means the eve of a day. You will meet it again for New Year."
+          "note": "Lejlet means the eve of a day. For New Year you will mostly hear it as lejliet."
         },
         {
           "mt": "il-presepju",
@@ -207,7 +207,7 @@
           "note": "Sena is feminine, so ġdida, the feminine of ġdid."
         },
         {
-          "mt": "lejlet l-Ewwel tas-Sena",
+          "mt": "lejliet l-Ewwel tas-Sena",
           "en": "New Year's Eve",
           "icon": "🥂",
           "note": "The eve of the first of the year."
@@ -260,7 +260,7 @@
               "en": "the new year"
             },
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "New Year's Eve"
             },
             {
@@ -287,7 +287,7 @@
           "max": 6,
           "items": [
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "New Year's Eve"
             },
             {
@@ -621,7 +621,7 @@
               "mt": "lejlet il-Milied",
               "en": "Christmas Eve",
               "icon": "🌙",
-              "note": "Lejlet means the eve of a day. You will meet it again for New Year."
+              "note": "Lejlet means the eve of a day. For New Year you will mostly hear it as lejliet."
             },
             {
               "mt": "il-presepju",
@@ -713,7 +713,7 @@
               "note": "Sena is feminine, so ġdida, the feminine of ġdid."
             },
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "New Year's Eve",
               "icon": "🥂",
               "note": "The eve of the first of the year."

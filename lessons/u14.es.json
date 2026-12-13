@@ -21,7 +21,7 @@
           "mt": "lejlet il-Milied",
           "en": "Nochebuena",
           "icon": "🌙",
-          "note": "Lejlet significa la víspera de un día. Lo volverás a ver en Año Nuevo."
+          "note": "Lejlet significa la víspera de un día. En Año Nuevo casi siempre lo oirás como lejliet."
         },
         {
           "mt": "il-presepju",
@@ -208,7 +208,7 @@
           "note": "Sena es femenino, por eso ġdida, el femenino de ġdid."
         },
         {
-          "mt": "lejlet l-Ewwel tas-Sena",
+          "mt": "lejliet l-Ewwel tas-Sena",
           "en": "Nochevieja",
           "icon": "🥂",
           "note": "La víspera del primero del año."
@@ -261,7 +261,7 @@
               "en": "el año nuevo"
             },
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "Nochevieja"
             },
             {
@@ -288,7 +288,7 @@
           "max": 6,
           "items": [
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "Nochevieja"
             },
             {
@@ -622,7 +622,7 @@
               "mt": "lejlet il-Milied",
               "en": "Nochebuena",
               "icon": "🌙",
-              "note": "Lejlet significa la víspera de un día. Lo volverás a ver en Año Nuevo."
+              "note": "Lejlet significa la víspera de un día. En Año Nuevo casi siempre lo oirás como lejliet."
             },
             {
               "mt": "il-presepju",
@@ -714,7 +714,7 @@
               "note": "Sena es femenino, por eso ġdida, el femenino de ġdid."
             },
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "Nochevieja",
               "icon": "🥂",
               "note": "La víspera del primero del año."

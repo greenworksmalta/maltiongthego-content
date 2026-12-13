@@ -1,10 +1,10 @@
 {
-  "contentVersion": 19,
+  "contentVersion": 20,
   "minAppVersion": "1.0.8",
-  "audioBase": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/audio",
-  "recordedManifest": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/audio/recorded.json",
-  "index": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/index.json",
-  "artBase": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/assets/unit-art",
+  "audioBase": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/audio",
+  "recordedManifest": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/audio/recorded.json",
+  "index": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/index.json",
+  "artBase": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/assets/unit-art",
   "audioAdditions": {
     "Anna": "0dc3c11cd097.mp3",
     "Anna u Ġużi": "0be1e937b3b6.mp3",
@@ -14,7 +14,7 @@
     "Bonġu, kif nista' ngħinek?": "d96cffd43066.mp3",
     "Bonġu. Mhux qed inħossni sew illum.": "a39d12553fc1.mp3",
     "Fejn kont taħdem?": "e5beb9120231.mp3",
-    "Fejn sejjer għall-Ewwel tas-Sena?": "c5dc8cb43fe0.mp3",
+    "Fejn sejjer għall-Ewwel tas-Sena?": "c5dc8cb43fe0r2.mp3",
     "Fil-kċina hemm żewġ siġġijiet.": "88c13d2cc916.mp3",
     "Fil-kċina hemm żewġ twieqi kbar.": "18339a2970d1.mp3",
     "Grazzi ħafna. Saħħa!": "fa841611bd67.mp3",
@@ -118,7 +118,7 @@
     "Santa Klaws": "20c9614161d0.mp3",
     "Se nkun Malta għal ġimagħtejn": "fedede19b3af.mp3",
     "Se tieħdu gost": "85683c2747bc.mp3",
-    "Se tieħdu gost. U għall-Ewwel tas-Sena, fejn sejrin?": "a9198378e21b.mp3",
+    "Se tieħdu gost. U għall-Ewwel tas-Sena, fejn sejrin?": "a9198378e21br2.mp3",
     "Sejjer għall-quddiesa ta' nofsillejl": "e8894088110b.mp3",
     "Sejra għand ommi għall-Milied": "6e86937b6420.mp3",
     "Sejra nixtri r-rigali għada": "fca5ed993271.mp3",
@@ -148,8 +148,10 @@
     "X'se tagħmlu għall-Milied?": "70159350416e.mp3",
     "Xi trid tixrob, kafe jew te?": "b26dc46d4a14.mp3",
     "dar / djar": "10eecceae87a.mp3",
+    "fejn sejjer għall-Ewwel tas-Sena?": "3b6bc2e51a83.mp3",
     "forn / fran": "a9b5c38c9ccd.mp3",
     "garaxx / garaxxijiet": "3df3d1fa1463.mp3",
+    "grazzi, u lilek ukoll": "a63ca95dbfdb.mp3",
     "għaxar bibien": "3c3fb448ee1a.mp3",
     "għoxrin tieqa": "829f46a63767.mp3",
     "id": "87ea5dfc8b8e.mp3",
@@ -162,6 +164,7 @@
     "il-Bambin": "f650f67b8961.mp3",
     "il-Kunċizzjoni": "f92239cd8196.mp3",
     "il-Milied": "edc023ddaf0c.mp3",
+    "il-Milied it-Tajjeb": "e6339114379c.mp3",
     "il-festi": "b26fee3680bc.mp3",
     "il-griżmejn": "a88a9df4b9b1.mp3",
     "il-lanċa tal-passiġġieri": "f58188c34574.mp3",
@@ -192,6 +195,7 @@
     "is-siġra tal-Milied": "d95054aa8c73.mp3",
     "is-sogħla": "43120f91c0cb.mp3",
     "ix-xagħar": "90b62aaddc46.mp3",
+    "ix-xahar id-dieħel sejra vaganza": "5841d2bd4660.mp3",
     "iż-żaqq": "402e55c7cc12.mp3",
     "kabord / kabords": "fc8d64e86513.mp3",
     "kafe": "cb88f2f68260.mp3",
@@ -220,6 +224,7 @@
     "l-uġigħ": "c78cc9435188.mp3",
     "lejlet il-Milied": "9c1cb03baa49.mp3",
     "lejlet l-Ewwel tas-Sena": "3df220421066.mp3",
+    "lejliet il-Milied": "ce0acc61fade.mp3",
     "lejliet l-Ewwel tas-Sena": "c6cc393953f8.mp3",
     "lift / liftijiet": "259279fd7631.mp3",
     "marid": "94207238d2a8.mp3",
@@ -230,9 +235,16 @@
     "qattus / qtates": "a7d895acb1bb.mp3",
     "salott / salotti": "00c391a5d348.mp3",
     "saqajn": "f996dcfefa28.mp3",
+    "se tieħdu gost": "aca7b491cc58.mp3",
     "sejjer": "07c39fc7172f.mp3",
+    "sejjer għall-quddiesa ta' nofsillejl": "755e35e5c96d.mp3",
     "sejra": "8b0f92cb4909.mp3",
+    "sejra għand ommi għall-Milied": "b928ddd906bb.mp3",
     "sejrin": "e8ef9e1a2db5.mp3",
+    "sejrin Għawdex il-ġimgħa d-dieħla": "572797923a29.mp3",
+    "sejrin għall-quddiesa ta' nofsillejl?": "e175705c86b0.mp3",
+    "sejrin għand oħti": "f3dd1cd74d29.mp3",
+    "sejrin il-Belt naraw il-logħob tan-nar": "17fde94a4fb2.mp3",
     "sieq": "30dd16c9b969.mp3",
     "siġġu / siġġijiet": "5d99f3027814.mp3",
     "te": "33e9505d1294.mp3",
@@ -240,6 +252,7 @@
     "te bil-lumi": "7b72f1857cb6.mp3",
     "tieqa / twieqi": "6c942a0e11cb.mp3",
     "tliet twieqi": "267f4642d2c1.mp3",
+    "x'se tagħmel għall-Milied?": "18921322dccc.mp3",
     "Ċaw Mary!": "3b91f627f2d5.mp3",
     "ċriev": "2cb6502b6b9a.mp3",
     "Ġużi": "3e6338dd6bbc.mp3",
@@ -354,8 +367,8 @@
       "Thank you very much. Bye!": "86287468a482.mp3",
       "Thanks, and to you too": "7d0426f9c5cb.mp3",
       "Thanks, and to you too!": "f03e6952571c.mp3",
-      "Thanks, Ġużi, and to you too!": "5618eaeefd7b.mp3",
-      "Thanks, Ġużi. Happy holidays!": "4c51735ace0b.mp3",
+      "Thanks, Ġużi, and to you too!": "5618eaeefd7br2.mp3",
+      "Thanks, Ġużi. Happy holidays!": "4c51735ace0br2.mp3",
       "The Body, Health & a Pharmacy Visit": "7d07917dc2a2.mp3",
       "The body": "bd15a50a9eee.mp3",
       "The dogs are in the garden.": "e1979905f126.mp3",
@@ -563,7 +576,7 @@
       "Felicitaciones de la temporada": "79bb25103576.mp3",
       "Feliz Navidad": "52a10b0bdd84.mp3",
       "Gracias, y a ti también": "cfcdc7f2a6dd.mp3",
-      "Gracias, Ġużi. ¡Felices fiestas!": "c4cdc402ec12.mp3",
+      "Gracias, Ġużi. ¡Felices fiestas!": "c4cdc402ec12r2.mp3",
       "Gramática · El plural": "38b88aeb9bb7.mp3",
       "Gramática · Kont": "9d5a24e9d591.mp3",
       "Gramática · Usar kont": "4bb3deb2417c.mp3",
@@ -783,7 +796,7 @@
       "¡Feliz Navidad!": "e33f6d68b38f.mp3",
       "¡Feliz Navidad, Anna!": "b5ad30b0b2d4.mp3",
       "¡Gracias, y a ti también!": "c0fbf8b0835d.mp3",
-      "¡Gracias, Ġużi, y a ti también!": "beeb33b13218.mp3",
+      "¡Gracias, Ġużi, y a ti también!": "beeb33b13218r2.mp3",
       "¡Muy bien! ¡Feliz Año Nuevo a todos!": "bdd0d28488f6.mp3",
       "¡Qué interesante es oír hablar del pasado, abuelo!": "ad9e54bcbd8e.mp3",
       "¡Sí, comía dulces todos los días!": "0e45b0d2f18e.mp3",
@@ -814,147 +827,147 @@
   },
   "lessons": {
     "extra1": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/extra1.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/extra1.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/extra1.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/extra1.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/extra1.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/extra1.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/extra1.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/extra1.es.json"
       }
     },
     "extra2": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/extra2.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/extra2.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/extra2.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/extra2.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/extra2.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/extra2.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/extra2.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/extra2.es.json"
       }
     },
     "u1": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u1.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u1.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u1.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u1.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u1.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u1.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u1.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u1.es.json"
       }
     },
     "u2": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u2.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u2.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u2.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u2.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u2.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u2.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u2.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u2.es.json"
       }
     },
     "u3": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u3.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u3.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u3.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u3.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u3.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u3.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u3.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u3.es.json"
       }
     },
     "u4": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u4.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u4.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u4.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u4.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u4.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u4.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u4.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u4.es.json"
       }
     },
     "u5": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u5.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u5.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u5.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u5.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u5.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u5.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u5.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u5.es.json"
       }
     },
     "u6": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u6.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u6.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u6.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u6.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u6.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u6.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u6.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u6.es.json"
       }
     },
     "u7": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u7.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u7.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u7.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u7.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u7.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u7.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u7.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u7.es.json"
       }
     },
     "u8": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u8.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u8.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u8.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u8.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u8.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u8.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u8.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u8.es.json"
       }
     },
     "u9": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u9.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u9.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u9.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u9.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u9.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u9.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u9.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u9.es.json"
       }
     },
     "u10": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u10.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u10.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u10.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u10.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u10.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u10.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u10.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u10.es.json"
       }
     },
     "u11": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u11.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u11.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u11.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u11.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u11.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u11.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u11.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u11.es.json"
       }
     },
     "u12": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u12.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u12.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u12.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u12.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u12.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u12.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u12.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u12.es.json"
       }
     },
     "u13": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u13.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u13.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u13.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u13.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u13.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u13.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u13.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u13.es.json"
       }
     },
     "u14": {
-      "v": 19,
+      "v": 20,
       "files": {
-        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u14.json",
-        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/u14.es.json",
-        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u14.json",
-        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-17/lessons/overviews/u14.es.json"
+        "lesson": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u14.json",
+        "lesson.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/u14.es.json",
+        "overview": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u14.json",
+        "overview.es": "https://cdn.jsdelivr.net/gh/greenworksmalta/maltiongthego-content@drop-18/lessons/overviews/u14.es.json"
       }
     }
   }

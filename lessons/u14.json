@@ -72,7 +72,7 @@
         },
         {
           "mt": "il-quddiesa ta' nofsillejl",
-          "en": "midnight mass",
+          "en": "the midnight mass",
           "icon": "⛪",
           "note": "Nofsillejl is midnight, written as one word."
         },
@@ -80,7 +80,7 @@
           "mt": "il-priedka tal-Milied",
           "en": "the Christmas sermon",
           "icon": "🗣️",
-          "note": "Given by a child at midnight mass, a Maltese tradition."
+          "note": "Given by a child at the midnight mass, a Maltese tradition."
         },
         {
           "mt": "l-ikla tal-Milied",
@@ -129,7 +129,7 @@
             },
             {
               "mt": "il-quddiesa ta' nofsillejl",
-              "en": "midnight mass"
+              "en": "the midnight mass"
             }
           ]
         },
@@ -673,7 +673,7 @@
             },
             {
               "mt": "il-quddiesa ta' nofsillejl",
-              "en": "midnight mass",
+              "en": "the midnight mass",
               "icon": "⛪",
               "note": "Nofsillejl is midnight, written as one word."
             },
@@ -681,7 +681,7 @@
               "mt": "il-priedka tal-Milied",
               "en": "the Christmas sermon",
               "icon": "🗣️",
-              "note": "Given by a child at midnight mass, a Maltese tradition."
+              "note": "Given by a child at the midnight mass, a Maltese tradition."
             },
             {
               "mt": "l-ikla tal-Milied",

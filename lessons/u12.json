@@ -37,7 +37,7 @@
         {
           "mt": "il-ħaddied",
           "en": "the blacksmith",
-          "icon": "🔨",
+          "icon": "⚒️",
           "note": "Worked iron for tools and things around the house."
         },
         {
@@ -61,7 +61,7 @@
         {
           "mt": "il-ħanut tat-te",
           "en": "the tea shop",
-          "icon": "☕",
+          "icon": "🍵",
           "note": "Somewhere to sit, talk and drink; a social place more than a shop."
         }
       ],
@@ -175,6 +175,7 @@
         {
           "mt": "il-karozzin",
           "en": "the horse-drawn carriage",
+          "iconImg": "karozzin.jpg",
           "icon": "🎠",
           "note": "From 1856. Enclosed and sprung, and this time the driver could sit."
         },
@@ -217,6 +218,7 @@
         {
           "mt": "il-luzzu",
           "en": "a traditional Maltese fishing boat",
+          "iconImg": "luzzu.jpg",
           "icon": "🎣",
           "note": "The fishing boat with an eye painted on the bow."
         }
@@ -294,6 +296,7 @@
       "title": "Talking to grandad · a chat",
       "subtitle": "Dialogue with a grandfather on how things used to be",
       "intro": "Mary asks her grandfather about old Malta. Listen for kont, it turns up in almost every line.",
+      "speakers": ["🧒","👴"],
       "dialogue": [
         {
           "mt": "Nannu, kif kont tmur għax-xogħol meta kont żgħir?",
@@ -573,7 +576,7 @@
             {
               "mt": "il-ħaddied",
               "en": "the blacksmith",
-              "icon": "🔨",
+              "icon": "⚒️",
               "note": "Worked iron for tools and things around the house."
             },
             {
@@ -597,7 +600,7 @@
             {
               "mt": "il-ħanut tat-te",
               "en": "the tea shop",
-              "icon": "☕",
+              "icon": "🍵",
               "note": "Somewhere to sit, talk and drink; a social place more than a shop."
             }
           ]
@@ -614,6 +617,7 @@
             {
               "mt": "il-karozzin",
               "en": "the horse-drawn carriage",
+              "iconImg": "karozzin.jpg",
               "icon": "🎠",
               "note": "From 1856. Enclosed and sprung, and this time the driver could sit."
             },
@@ -656,6 +660,7 @@
             {
               "mt": "il-luzzu",
               "en": "a traditional Maltese fishing boat",
+              "iconImg": "luzzu.jpg",
               "icon": "🎣",
               "note": "The fishing boat with an eye painted on the bow."
             }

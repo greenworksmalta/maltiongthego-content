@@ -10,6 +10,7 @@
       "title": "El apartamento nuevo · una visita",
       "subtitle": "Il-flett il-ġdid: contar lo que hay en un lugar",
       "intro": "Joanne está viendo un apartamento y Karl se lo muestra. Casi todas las respuestas están en plural. Fíjate en cómo cambian las palabras cuando hay más de una.",
+      "speakers": ["🧑","🧑‍💼"],
       "dialogue": [
         {
           "mt": "Kemm hemm kmamar?",
@@ -212,7 +213,7 @@
             },
             {
               "en": "vestíbulo",
-              "icon": "🚶",
+              "icon": "🚪",
               "forms": [
                 {
                   "mt": "intrata",
@@ -226,7 +227,7 @@
             },
             {
               "en": "baño",
-              "icon": "🚻",
+              "icon": "🛁",
               "forms": [
                 {
                   "mt": "kamra tal-banju",
@@ -254,7 +255,7 @@
             },
             {
               "en": "dormitorio",
-              "icon": "💤",
+              "icon": "🛏️",
               "forms": [
                 {
                   "mt": "kamra tas-sodda",
@@ -282,7 +283,7 @@
             },
             {
               "en": "cocina",
-              "icon": "🥘",
+              "icon": "🍳",
               "forms": [
                 {
                   "mt": "kċina",
@@ -324,7 +325,7 @@
             },
             {
               "en": "sala",
-              "icon": "📺",
+              "icon": "🛋️",
               "forms": [
                 {
                   "mt": "salott",
@@ -794,6 +795,7 @@
             },
             {
               "en": "arco",
+              "iconImg": "arka.png",
               "icon": "🏛️",
               "forms": [
                 {
@@ -1483,12 +1485,12 @@
             {
               "mt": "intrata",
               "en": "vestíbulo",
-              "icon": "🚶"
+              "icon": "🚪"
             },
             {
               "mt": "kamra tal-banju",
               "en": "baño",
-              "icon": "🚻"
+              "icon": "🛁"
             },
             {
               "mt": "kamra tal-ikel",
@@ -1498,7 +1500,7 @@
             {
               "mt": "kamra tas-sodda",
               "en": "dormitorio",
-              "icon": "💤"
+              "icon": "🛏️"
             },
             {
               "mt": "kantina",
@@ -1508,7 +1510,7 @@
             {
               "mt": "kċina",
               "en": "cocina",
-              "icon": "🥘"
+              "icon": "🍳"
             },
             {
               "mt": "lift",
@@ -1523,7 +1525,7 @@
             {
               "mt": "salott",
               "en": "sala",
-              "icon": "📺"
+              "icon": "🛋️"
             },
             {
               "mt": "taraġ",
@@ -1544,11 +1546,13 @@
             {
               "mt": "siġġu",
               "en": "silla",
+              "iconImg": "siggu.jpg",
               "icon": "🪑"
             },
             {
               "mt": "mejda",
               "en": "mesa",
+              "iconImg": "mejda.jpg",
               "icon": "🍽️"
             },
             {
@@ -1702,6 +1706,7 @@
             {
               "mt": "ħnejja",
               "en": "arco",
+              "iconImg": "arka.png",
               "icon": "🏛️"
             },
             {

@@ -13,6 +13,7 @@
         {
           "mt": "ir-ras",
           "en": "the head",
+          "iconImg": "ras.png",
           "icon": "🧠",
           "note": "Uġigħ ta' ras, a headache, is the phrase you will need most."
         },
@@ -43,6 +44,7 @@
         {
           "mt": "ix-xagħar",
           "en": "the hair",
+          "iconImg": "xaghar.png",
           "icon": "🦳",
           "note": "One word for the whole head of hair, not a count of strands."
         },
@@ -233,7 +235,7 @@
         {
           "mt": "is-sogħla",
           "en": "the cough",
-          "icon": "😶‍🌫️",
+          "icon": "😷",
           "note": "To cough is nisgħol."
         },
         {
@@ -263,13 +265,13 @@
         {
           "mt": "l-ispiżerija",
           "en": "the pharmacy",
-          "icon": "💊",
+          "icon": "⚕️",
           "note": "Takes l- with a helping i. Open on a village rota on Sundays."
         },
         {
           "mt": "il-mediċina",
           "en": "the medicine",
-          "icon": "🧪",
+          "icon": "💊",
           "note": "Also duwa in everyday speech."
         },
         {
@@ -350,6 +352,7 @@
       "title": "At the pharmacy · a chat",
       "subtitle": "Mary describes what is wrong and is sent home to rest",
       "intro": "Every Maltese village has a pharmacy, and the pharmacist is usually the first person you ask. Listen for għandi, it carries almost every symptom in this conversation.",
+      "speakers": ["🧑‍⚕️","🤒"],
       "dialogue": [
         {
           "mt": "Bonġu, kif nista' ngħinek?",
@@ -617,6 +620,7 @@
             {
               "mt": "ir-ras",
               "en": "the head",
+              "iconImg": "ras.png",
               "icon": "🧠",
               "note": "Uġigħ ta' ras, a headache, is the phrase you will need most."
             },
@@ -647,6 +651,7 @@
             {
               "mt": "ix-xagħar",
               "en": "the hair",
+              "iconImg": "xaghar.png",
               "icon": "🦳",
               "note": "One word for the whole head of hair, not a count of strands."
             },
@@ -742,7 +747,7 @@
             {
               "mt": "is-sogħla",
               "en": "the cough",
-              "icon": "😶‍🌫️",
+              "icon": "😷",
               "note": "To cough is nisgħol."
             },
             {
@@ -772,13 +777,13 @@
             {
               "mt": "l-ispiżerija",
               "en": "the pharmacy",
-              "icon": "💊",
+              "icon": "⚕️",
               "note": "Takes l- with a helping i. Open on a village rota on Sundays."
             },
             {
               "mt": "il-mediċina",
               "en": "the medicine",
-              "icon": "🧪",
+              "icon": "💊",
               "note": "Also duwa in everyday speech."
             },
             {

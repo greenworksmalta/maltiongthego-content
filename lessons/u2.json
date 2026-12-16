@@ -9,6 +9,7 @@
       "title": "Buying something small",
       "subtitle": "Nixtri xi ħaġa: numbers, prices, paying",
       "intro": "Buying pastizzi at the counter.",
+      "speakers": ["🙋","🧑‍🍳"],
       "dialogue": [
         {
           "mt": "Bonġu, kemm jiswa dan il-pastizz?",
@@ -244,36 +245,43 @@
         },
         {
           "icon": "4️⃣",
+          "n": "4th",
           "mt": "Ir-raba'",
           "en": "Fourth"
         },
         {
           "icon": "5️⃣",
+          "n": "5th",
           "mt": "Il-ħames",
           "en": "Fifth"
         },
         {
           "icon": "6️⃣",
+          "n": "6th",
           "mt": "Is-sitt",
           "en": "Sixth"
         },
         {
           "icon": "7️⃣",
+          "n": "7th",
           "mt": "Is-seba'",
           "en": "Seventh"
         },
         {
           "icon": "8️⃣",
+          "n": "8th",
           "mt": "It-tmien",
           "en": "Eighth"
         },
         {
           "icon": "9️⃣",
+          "n": "9th",
           "mt": "Id-disa'",
           "en": "Ninth"
         },
         {
           "icon": "🔟",
+          "n": "10th",
           "mt": "L-għaxar",
           "en": "Tenth"
         }
@@ -316,41 +324,49 @@
       "intro": "The tens, plus zero and one hundred. To count the numbers in between, say the unit first, then 'u' (and), then the ten: wieħed u ħamsin (51), tnejn u ħamsin (52), tlieta u sittin (63).",
       "items": [
         {
+          "n": 0,
           "icon": "0️⃣",
           "mt": "żero",
           "en": "zero"
         },
         {
+          "n": 40,
           "icon": "🔢",
           "mt": "erbgħin",
           "en": "forty"
         },
         {
+          "n": 50,
           "icon": "🔢",
           "mt": "ħamsin",
           "en": "fifty"
         },
         {
+          "n": 60,
           "icon": "🔢",
           "mt": "sittin",
           "en": "sixty"
         },
         {
+          "n": 70,
           "icon": "🔢",
           "mt": "sebgħin",
           "en": "seventy"
         },
         {
+          "n": 80,
           "icon": "🔢",
           "mt": "tmenin",
           "en": "eighty"
         },
         {
+          "n": 90,
           "icon": "🔢",
           "mt": "disgħin",
           "en": "ninety"
         },
         {
+          "n": 100,
           "icon": "💯",
           "mt": "mija",
           "en": "one hundred"
@@ -380,7 +396,7 @@
           "en": "cent / cents"
         },
         {
-          "icon": "❓",
+          "icon": "🏷️",
           "mt": "Kemm jiswa?",
           "en": "How much does it cost?"
         },
@@ -410,7 +426,7 @@
           "en": "the phone number"
         },
         {
-          "icon": "❓",
+          "icon": "📱",
           "mt": "X'inhu n-numru tiegħek?",
           "en": "What's your number?"
         }
@@ -424,64 +440,88 @@
       "intro": "The twelve months of the year.",
       "items": [
         {
-          "icon": "❄️",
+          "icon": "🌧️",
+          "screen": "January to June",
           "mt": "Jannar",
-          "en": "January"
+          "en": "January",
+          "note": "Mild and rainy, around 15°C. Shops have their January sales and the island is quiet."
         },
         {
-          "icon": "💝",
+          "icon": "🎭",
+          "screen": "January to June",
           "mt": "Frar",
-          "en": "February"
-        },
-        {
-          "icon": "🌱",
-          "mt": "Marzu",
-          "en": "March"
-        },
-        {
-          "icon": "🌸",
-          "mt": "April",
-          "en": "April"
+          "en": "February",
+          "note": "10 February is the feast of St Paul's Shipwreck, and Carnival fills Valletta and Nadur with floats and costumes."
         },
         {
           "icon": "🌼",
-          "mt": "Mejju",
-          "en": "May"
+          "screen": "January to June",
+          "mt": "Marzu",
+          "en": "March",
+          "note": "Spring arrives and the countryside turns green and yellow. 19 March (St Joseph) and 31 March (Freedom Day) are public holidays."
+        },
+        {
+          "icon": "🐣",
+          "screen": "January to June",
+          "mt": "April",
+          "en": "April",
+          "note": "Usually Easter: Good Friday processions in many towns, and figolli, almond-filled Easter biscuits, in every shop."
         },
         {
           "icon": "☀️",
-          "mt": "Ġunju",
-          "en": "June"
+          "screen": "January to June",
+          "mt": "Mejju",
+          "en": "May",
+          "note": "Warm sunny days, around 22°C, perfect for walks before the summer heat. 1 May is Workers' Day, a public holiday."
         },
         {
-          "icon": "🌊",
-          "mt": "Lulju",
-          "en": "July"
+          "icon": "🎆",
+          "screen": "January to June",
+          "mt": "Ġunju",
+          "en": "June",
+          "note": "Village feasts begin, with fireworks, band marches and decorated streets. 7 June (Sette Giugno) and 29 June (Mnarja) are public holidays."
         },
         {
           "icon": "🏖️",
+          "screen": "July to December",
+          "mt": "Lulju",
+          "en": "July",
+          "note": "Hot and dry, around 30°C. Everyone heads to the beach, and the Malta Jazz Festival plays in Valletta."
+        },
+        {
+          "icon": "🌡️",
+          "screen": "July to December",
           "mt": "Awwissu",
-          "en": "August"
+          "en": "August",
+          "note": "The hottest month. Many locals take their holidays, and 15 August (Santa Marija) brings feasts in many villages."
         },
         {
-          "icon": "🍂",
+          "icon": "⛵",
+          "screen": "July to December",
           "mt": "Settembru",
-          "en": "September"
+          "en": "September",
+          "note": "The sea is at its warmest. 8 September (Victory Day) brings the regatta in the Grand Harbour, and 21 September is Independence Day."
         },
         {
-          "icon": "🎃",
+          "icon": "🎨",
+          "screen": "July to December",
           "mt": "Ottubru",
-          "en": "October"
+          "en": "October",
+          "note": "Notte Bianca fills Valletta with a night of art and music, and the first autumn storms bring welcome rain."
         },
         {
-          "icon": "🍁",
+          "icon": "🍊",
+          "screen": "July to December",
           "mt": "Novembru",
-          "en": "November"
+          "en": "November",
+          "note": "Cooler and greener. Orange and lemon trees fill with fruit, and it's a calm month for exploring the islands."
         },
         {
           "icon": "🎄",
+          "screen": "July to December",
           "mt": "Diċembru",
-          "en": "December"
+          "en": "December",
+          "note": "Cribs and lights fill the villages. 8 December, 13 December (Republic Day) and 25 December are public holidays."
         }
       ]
     },
@@ -560,151 +600,181 @@
           "icon": "🔢",
           "items": [
             {
+              "n": 1,
               "icon": "1️⃣",
               "mt": "wieħed",
               "en": "one"
             },
             {
+              "n": 2,
               "icon": "2️⃣",
               "mt": "tnejn",
               "en": "two"
             },
             {
+              "n": 3,
               "icon": "3️⃣",
               "mt": "tlieta",
               "en": "three"
             },
             {
+              "n": 4,
               "icon": "4️⃣",
               "mt": "erbgħa",
               "en": "four"
             },
             {
+              "n": 5,
               "icon": "5️⃣",
               "mt": "ħamsa",
               "en": "five"
             },
             {
+              "n": 6,
               "icon": "6️⃣",
               "mt": "sitta",
               "en": "six"
             },
             {
+              "n": 7,
               "icon": "7️⃣",
               "mt": "sebgħa",
               "en": "seven"
             },
             {
+              "n": 8,
               "icon": "8️⃣",
               "mt": "tmienja",
               "en": "eight"
             },
             {
+              "n": 9,
               "icon": "9️⃣",
               "mt": "disgħa",
               "en": "nine"
             },
             {
+              "n": 10,
               "icon": "🔟",
               "mt": "għaxra",
               "en": "ten"
             },
             {
+              "n": 11,
               "icon": "🔢",
               "mt": "ħdax",
               "en": "eleven"
             },
             {
+              "n": 12,
               "icon": "🔢",
               "mt": "tnax",
               "en": "twelve"
             },
             {
+              "n": 13,
               "icon": "🔢",
               "mt": "tlettax",
               "en": "thirteen"
             },
             {
+              "n": 14,
               "icon": "🔢",
               "mt": "erbatax",
               "en": "fourteen"
             },
             {
+              "n": 15,
               "icon": "🔢",
               "mt": "ħmistax",
               "en": "fifteen"
             },
             {
+              "n": 16,
               "icon": "🔢",
               "mt": "sittax",
               "en": "sixteen"
             },
             {
+              "n": 17,
               "icon": "🔢",
               "mt": "sbatax",
               "en": "seventeen"
             },
             {
+              "n": 18,
               "icon": "🔢",
               "mt": "tmintax",
               "en": "eighteen"
             },
             {
+              "n": 19,
               "icon": "🔢",
               "mt": "dsatax",
               "en": "nineteen"
             },
             {
+              "n": 20,
               "icon": "🔢",
               "mt": "għoxrin",
               "en": "twenty"
             },
             {
+              "n": 21,
               "icon": "🔢",
               "mt": "wieħed u għoxrin",
               "en": "twenty-one"
             },
             {
+              "n": 22,
               "icon": "🔢",
               "mt": "tnejn u għoxrin",
               "en": "twenty-two"
             },
             {
+              "n": 23,
               "icon": "🔢",
               "mt": "tlieta u għoxrin",
               "en": "twenty-three"
             },
             {
+              "n": 24,
               "icon": "🔢",
               "mt": "erbgħa u għoxrin",
               "en": "twenty-four"
             },
             {
+              "n": 25,
               "icon": "🔢",
               "mt": "ħamsa u għoxrin",
               "en": "twenty-five"
             },
             {
+              "n": 26,
               "icon": "🔢",
               "mt": "sitta u għoxrin",
               "en": "twenty-six"
             },
             {
+              "n": 27,
               "icon": "🔢",
               "mt": "sebgħa u għoxrin",
               "en": "twenty-seven"
             },
             {
+              "n": 28,
               "icon": "🔢",
               "mt": "tmienja u għoxrin",
               "en": "twenty-eight"
             },
             {
+              "n": 29,
               "icon": "🔢",
               "mt": "disgħa u għoxrin",
               "en": "twenty-nine"
             },
             {
+              "n": 30,
               "icon": "🔢",
               "mt": "tletin",
               "en": "thirty"
@@ -731,36 +801,43 @@
               "en": "Third"
             },
             {
+              "n": "4th",
               "icon": "4️⃣",
               "mt": "Ir-raba'",
               "en": "Fourth"
             },
             {
+              "n": "5th",
               "icon": "5️⃣",
               "mt": "Il-ħames",
               "en": "Fifth"
             },
             {
+              "n": "6th",
               "icon": "6️⃣",
               "mt": "Is-sitt",
               "en": "Sixth"
             },
             {
+              "n": "7th",
               "icon": "7️⃣",
               "mt": "Is-seba'",
               "en": "Seventh"
             },
             {
+              "n": "8th",
               "icon": "8️⃣",
               "mt": "It-tmien",
               "en": "Eighth"
             },
             {
+              "n": "9th",
               "icon": "9️⃣",
               "mt": "Id-disa'",
               "en": "Ninth"
             },
             {
+              "n": "10th",
               "icon": "🔟",
               "mt": "L-għaxar",
               "en": "Tenth"
@@ -772,41 +849,49 @@
           "icon": "💯",
           "items": [
             {
+              "n": 0,
               "icon": "0️⃣",
               "mt": "żero",
               "en": "zero"
             },
             {
+              "n": 40,
               "icon": "🔢",
               "mt": "erbgħin",
               "en": "forty"
             },
             {
+              "n": 50,
               "icon": "🔢",
               "mt": "ħamsin",
               "en": "fifty"
             },
             {
+              "n": 60,
               "icon": "🔢",
               "mt": "sittin",
               "en": "sixty"
             },
             {
+              "n": 70,
               "icon": "🔢",
               "mt": "sebgħin",
               "en": "seventy"
             },
             {
+              "n": 80,
               "icon": "🔢",
               "mt": "tmenin",
               "en": "eighty"
             },
             {
+              "n": 90,
               "icon": "🔢",
               "mt": "disgħin",
               "en": "ninety"
             },
             {
+              "n": 100,
               "icon": "💯",
               "mt": "mija",
               "en": "one hundred"
@@ -833,7 +918,7 @@
               "en": "cent / cents"
             },
             {
-              "icon": "❓",
+              "icon": "🏷️",
               "mt": "Kemm jiswa?",
               "en": "How much does it cost?"
             },
@@ -863,7 +948,7 @@
               "en": "the phone number"
             },
             {
-              "icon": "❓",
+              "icon": "📱",
               "mt": "X'inhu n-numru tiegħek?",
               "en": "What's your number?"
             }
@@ -874,57 +959,57 @@
           "icon": "📅",
           "items": [
             {
-              "icon": "❄️",
+              "icon": "🌧️",
               "mt": "Jannar",
               "en": "January"
             },
             {
-              "icon": "💝",
+              "icon": "🎭",
               "mt": "Frar",
               "en": "February"
             },
             {
-              "icon": "🌱",
+              "icon": "🌼",
               "mt": "Marzu",
               "en": "March"
             },
             {
-              "icon": "🌸",
+              "icon": "🐣",
               "mt": "April",
               "en": "April"
             },
             {
-              "icon": "🌼",
+              "icon": "☀️",
               "mt": "Mejju",
               "en": "May"
             },
             {
-              "icon": "☀️",
+              "icon": "🎆",
               "mt": "Ġunju",
               "en": "June"
             },
             {
-              "icon": "🌊",
+              "icon": "🏖️",
               "mt": "Lulju",
               "en": "July"
             },
             {
-              "icon": "🏖️",
+              "icon": "🌡️",
               "mt": "Awwissu",
               "en": "August"
             },
             {
-              "icon": "🍂",
+              "icon": "⛵",
               "mt": "Settembru",
               "en": "September"
             },
             {
-              "icon": "🎃",
+              "icon": "🎨",
               "mt": "Ottubru",
               "en": "October"
             },
             {
-              "icon": "🍁",
+              "icon": "🍊",
               "mt": "Novembru",
               "en": "November"
             },

@@ -10,6 +10,7 @@
       "title": "Comprar algo pequeño",
       "subtitle": "Nixtri xi ħaġa: numbers, prices, paying",
       "intro": "Comprando pastizzi en el mostrador.",
+      "speakers": ["🙋","🧑‍🍳"],
       "dialogue": [
         {
           "mt": "Bonġu, kemm jiswa dan il-pastizz?",
@@ -240,30 +241,37 @@
           "en": "Tercero"
         },
         {
+          "n": "4th",
           "mt": "Ir-raba'",
           "en": "Cuarto"
         },
         {
+          "n": "5th",
           "mt": "Il-ħames",
           "en": "Quinto"
         },
         {
+          "n": "6th",
           "mt": "Is-sitt",
           "en": "Sexto"
         },
         {
+          "n": "7th",
           "mt": "Is-seba'",
           "en": "Séptimo"
         },
         {
+          "n": "8th",
           "mt": "It-tmien",
           "en": "Octavo"
         },
         {
+          "n": "9th",
           "mt": "Id-disa'",
           "en": "Noveno"
         },
         {
+          "n": "10th",
           "mt": "L-għaxar",
           "en": "Décimo"
         }
@@ -306,41 +314,49 @@
       "intro": "Las decenas, más el cero y el cien. Para contar los números intermedios, di primero la unidad, luego 'u' (y), y después la decena: wieħed u ħamsin (51), tnejn u ħamsin (52), tlieta u sittin (63).",
       "items": [
         {
+          "n": 0,
           "mt": "żero",
           "en": "cero",
           "icon": "0️⃣"
         },
         {
+          "n": 40,
           "mt": "erbgħin",
           "en": "cuarenta",
           "icon": "🔢"
         },
         {
+          "n": 50,
           "mt": "ħamsin",
           "en": "cincuenta",
           "icon": "🔢"
         },
         {
+          "n": 60,
           "mt": "sittin",
           "en": "sesenta",
           "icon": "🔢"
         },
         {
+          "n": 70,
           "mt": "sebgħin",
           "en": "setenta",
           "icon": "🔢"
         },
         {
+          "n": 80,
           "mt": "tmenin",
           "en": "ochenta",
           "icon": "🔢"
         },
         {
+          "n": 90,
           "mt": "disgħin",
           "en": "noventa",
           "icon": "🔢"
         },
         {
+          "n": 100,
           "mt": "mija",
           "en": "cien",
           "icon": "💯"
@@ -372,7 +388,7 @@
         {
           "mt": "Kemm jiswa?",
           "en": "¿Cuánto cuesta?",
-          "icon": "❓"
+          "icon": "🏷️"
         },
         {
           "mt": "Bil-flus",
@@ -402,7 +418,7 @@
         {
           "mt": "X'inhu n-numru tiegħek?",
           "en": "¿Cuál es tu número?",
-          "icon": "❓"
+          "icon": "📱"
         }
       ]
     },
@@ -414,63 +430,87 @@
       "intro": "Los doce meses del año.",
       "items": [
         {
+          "screen": "De enero a junio",
           "mt": "Jannar",
           "en": "enero",
-          "icon": "❄️"
+          "note": "Suave y lluvioso, unos 15 °C. Las tiendas tienen rebajas de enero y la isla está tranquila.",
+          "icon": "🌧️"
         },
         {
+          "screen": "De enero a junio",
           "mt": "Frar",
           "en": "febrero",
-          "icon": "💝"
+          "note": "El 10 de febrero es la fiesta del Naufragio de San Pablo, y el Carnaval llena La Valeta y Nadur de carrozas y disfraces.",
+          "icon": "🎭"
         },
         {
+          "screen": "De enero a junio",
           "mt": "Marzu",
           "en": "marzo",
-          "icon": "🌱"
-        },
-        {
-          "mt": "April",
-          "en": "abril",
-          "icon": "🌸"
-        },
-        {
-          "mt": "Mejju",
-          "en": "mayo",
+          "note": "Llega la primavera y el campo se vuelve verde y amarillo. El 19 de marzo (San José) y el 31 de marzo (Día de la Libertad) son festivos.",
           "icon": "🌼"
         },
         {
-          "mt": "Ġunju",
-          "en": "junio",
+          "screen": "De enero a junio",
+          "mt": "April",
+          "en": "abril",
+          "note": "Normalmente es Semana Santa: procesiones de Viernes Santo en muchos pueblos y figolli, galletas de Pascua rellenas de almendra, en todas las tiendas.",
+          "icon": "🐣"
+        },
+        {
+          "screen": "De enero a junio",
+          "mt": "Mejju",
+          "en": "mayo",
+          "note": "Días cálidos y soleados, unos 22 °C, perfectos para pasear antes del calor. El 1 de mayo es el Día del Trabajador, festivo.",
           "icon": "☀️"
         },
         {
-          "mt": "Lulju",
-          "en": "julio",
-          "icon": "🌊"
+          "screen": "De enero a junio",
+          "mt": "Ġunju",
+          "en": "junio",
+          "note": "Empiezan las fiestas de los pueblos, con fuegos artificiales, bandas y calles decoradas. El 7 de junio (Sette Giugno) y el 29 de junio (Mnarja) son festivos.",
+          "icon": "🎆"
         },
         {
-          "mt": "Awwissu",
-          "en": "agosto",
+          "screen": "De julio a diciembre",
+          "mt": "Lulju",
+          "en": "julio",
+          "note": "Caluroso y seco, unos 30 °C. Todo el mundo va a la playa y el Malta Jazz Festival suena en La Valeta.",
           "icon": "🏖️"
         },
         {
+          "screen": "De julio a diciembre",
+          "mt": "Awwissu",
+          "en": "agosto",
+          "note": "El mes más caluroso. Muchos malteses se van de vacaciones, y el 15 de agosto (Santa Marija) hay fiestas en muchos pueblos.",
+          "icon": "🌡️"
+        },
+        {
+          "screen": "De julio a diciembre",
           "mt": "Settembru",
           "en": "septiembre",
-          "icon": "🍂"
+          "note": "El mar está más cálido que nunca. El 8 de septiembre (Día de la Victoria) hay regata en el Gran Puerto, y el 21 de septiembre es el Día de la Independencia.",
+          "icon": "⛵"
         },
         {
+          "screen": "De julio a diciembre",
           "mt": "Ottubru",
           "en": "octubre",
-          "icon": "🎃"
+          "note": "La Notte Bianca llena La Valeta de arte y música durante una noche, y llegan las primeras tormentas de otoño.",
+          "icon": "🎨"
         },
         {
+          "screen": "De julio a diciembre",
           "mt": "Novembru",
           "en": "noviembre",
-          "icon": "🍁"
+          "note": "Más fresco y más verde. Los naranjos y limoneros se llenan de fruta, y es un mes tranquilo para recorrer las islas.",
+          "icon": "🍊"
         },
         {
+          "screen": "De julio a diciembre",
           "mt": "Diċembru",
           "en": "diciembre",
+          "note": "Belenes y luces llenan los pueblos. El 8 de diciembre, el 13 de diciembre (Día de la República) y el 25 de diciembre son festivos.",
           "icon": "🎄"
         }
       ]
@@ -549,151 +589,181 @@
           "title": "Números del 1 al 30",
           "items": [
             {
+              "n": 1,
               "mt": "wieħed",
               "en": "uno",
               "icon": "1️⃣"
             },
             {
+              "n": 2,
               "mt": "tnejn",
               "en": "dos",
               "icon": "2️⃣"
             },
             {
+              "n": 3,
               "mt": "tlieta",
               "en": "tres",
               "icon": "3️⃣"
             },
             {
+              "n": 4,
               "mt": "erbgħa",
               "en": "cuatro",
               "icon": "4️⃣"
             },
             {
+              "n": 5,
               "mt": "ħamsa",
               "en": "cinco",
               "icon": "5️⃣"
             },
             {
+              "n": 6,
               "mt": "sitta",
               "en": "seis",
               "icon": "6️⃣"
             },
             {
+              "n": 7,
               "mt": "sebgħa",
               "en": "siete",
               "icon": "7️⃣"
             },
             {
+              "n": 8,
               "mt": "tmienja",
               "en": "ocho",
               "icon": "8️⃣"
             },
             {
+              "n": 9,
               "mt": "disgħa",
               "en": "nueve",
               "icon": "9️⃣"
             },
             {
+              "n": 10,
               "mt": "għaxra",
               "en": "diez",
               "icon": "🔟"
             },
             {
+              "n": 11,
               "mt": "ħdax",
               "en": "once",
               "icon": "🔢"
             },
             {
+              "n": 12,
               "mt": "tnax",
               "en": "doce",
               "icon": "🔢"
             },
             {
+              "n": 13,
               "mt": "tlettax",
               "en": "trece",
               "icon": "🔢"
             },
             {
+              "n": 14,
               "mt": "erbatax",
               "en": "catorce",
               "icon": "🔢"
             },
             {
+              "n": 15,
               "mt": "ħmistax",
               "en": "quince",
               "icon": "🔢"
             },
             {
+              "n": 16,
               "mt": "sittax",
               "en": "dieciséis",
               "icon": "🔢"
             },
             {
+              "n": 17,
               "mt": "sbatax",
               "en": "diecisiete",
               "icon": "🔢"
             },
             {
+              "n": 18,
               "mt": "tmintax",
               "en": "dieciocho",
               "icon": "🔢"
             },
             {
+              "n": 19,
               "mt": "dsatax",
               "en": "diecinueve",
               "icon": "🔢"
             },
             {
+              "n": 20,
               "mt": "għoxrin",
               "en": "veinte",
               "icon": "🔢"
             },
             {
+              "n": 21,
               "mt": "wieħed u għoxrin",
               "en": "veintiuno",
               "icon": "🔢"
             },
             {
+              "n": 22,
               "mt": "tnejn u għoxrin",
               "en": "veintidós",
               "icon": "🔢"
             },
             {
+              "n": 23,
               "mt": "tlieta u għoxrin",
               "en": "veintitrés",
               "icon": "🔢"
             },
             {
+              "n": 24,
               "mt": "erbgħa u għoxrin",
               "en": "veinticuatro",
               "icon": "🔢"
             },
             {
+              "n": 25,
               "mt": "ħamsa u għoxrin",
               "en": "veinticinco",
               "icon": "🔢"
             },
             {
+              "n": 26,
               "mt": "sitta u għoxrin",
               "en": "veintiséis",
               "icon": "🔢"
             },
             {
+              "n": 27,
               "mt": "sebgħa u għoxrin",
               "en": "veintisiete",
               "icon": "🔢"
             },
             {
+              "n": 28,
               "mt": "tmienja u għoxrin",
               "en": "veintiocho",
               "icon": "🔢"
             },
             {
+              "n": 29,
               "mt": "disgħa u għoxrin",
               "en": "veintinueve",
               "icon": "🔢"
             },
             {
+              "n": 30,
               "mt": "tletin",
               "en": "treinta",
               "icon": "🔢"
@@ -720,36 +790,43 @@
               "icon": "🥉"
             },
             {
+              "n": "4th",
               "mt": "Ir-raba'",
               "en": "Cuarto",
               "icon": "4️⃣"
             },
             {
+              "n": "5th",
               "mt": "Il-ħames",
               "en": "Quinto",
               "icon": "5️⃣"
             },
             {
+              "n": "6th",
               "mt": "Is-sitt",
               "en": "Sexto",
               "icon": "6️⃣"
             },
             {
+              "n": "7th",
               "mt": "Is-seba'",
               "en": "Séptimo",
               "icon": "7️⃣"
             },
             {
+              "n": "8th",
               "mt": "It-tmien",
               "en": "Octavo",
               "icon": "8️⃣"
             },
             {
+              "n": "9th",
               "mt": "Id-disa'",
               "en": "Noveno",
               "icon": "9️⃣"
             },
             {
+              "n": "10th",
               "mt": "L-għaxar",
               "en": "Décimo",
               "icon": "🔟"
@@ -761,41 +838,49 @@
           "title": "Decenas y cien",
           "items": [
             {
+              "n": 0,
               "mt": "żero",
               "en": "cero",
               "icon": "0️⃣"
             },
             {
+              "n": 40,
               "mt": "erbgħin",
               "en": "cuarenta",
               "icon": "🔢"
             },
             {
+              "n": 50,
               "mt": "ħamsin",
               "en": "cincuenta",
               "icon": "🔢"
             },
             {
+              "n": 60,
               "mt": "sittin",
               "en": "sesenta",
               "icon": "🔢"
             },
             {
+              "n": 70,
               "mt": "sebgħin",
               "en": "setenta",
               "icon": "🔢"
             },
             {
+              "n": 80,
               "mt": "tmenin",
               "en": "ochenta",
               "icon": "🔢"
             },
             {
+              "n": 90,
               "mt": "disgħin",
               "en": "noventa",
               "icon": "🔢"
             },
             {
+              "n": 100,
               "mt": "mija",
               "en": "cien",
               "icon": "💯"
@@ -824,7 +909,7 @@
             {
               "mt": "Kemm jiswa?",
               "en": "¿Cuánto cuesta?",
-              "icon": "❓"
+              "icon": "🏷️"
             },
             {
               "mt": "Bil-flus",
@@ -854,7 +939,7 @@
             {
               "mt": "X'inhu n-numru tiegħek?",
               "en": "¿Cuál es tu número?",
-              "icon": "❓"
+              "icon": "📱"
             }
           ],
           "icon": "💰"
@@ -865,57 +950,57 @@
             {
               "mt": "Jannar",
               "en": "enero",
-              "icon": "❄️"
+              "icon": "🌧️"
             },
             {
               "mt": "Frar",
               "en": "febrero",
-              "icon": "💝"
+              "icon": "🎭"
             },
             {
               "mt": "Marzu",
               "en": "marzo",
-              "icon": "🌱"
+              "icon": "🌼"
             },
             {
               "mt": "April",
               "en": "abril",
-              "icon": "🌸"
+              "icon": "🐣"
             },
             {
               "mt": "Mejju",
               "en": "mayo",
-              "icon": "🌼"
+              "icon": "☀️"
             },
             {
               "mt": "Ġunju",
               "en": "junio",
-              "icon": "☀️"
+              "icon": "🎆"
             },
             {
               "mt": "Lulju",
               "en": "julio",
-              "icon": "🌊"
+              "icon": "🏖️"
             },
             {
               "mt": "Awwissu",
               "en": "agosto",
-              "icon": "🏖️"
+              "icon": "🌡️"
             },
             {
               "mt": "Settembru",
               "en": "septiembre",
-              "icon": "🍂"
+              "icon": "⛵"
             },
             {
               "mt": "Ottubru",
               "en": "octubre",
-              "icon": "🎃"
+              "icon": "🎨"
             },
             {
               "mt": "Novembru",
               "en": "noviembre",
-              "icon": "🍁"
+              "icon": "🍊"
             },
             {
               "mt": "Diċembru",

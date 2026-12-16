@@ -10,6 +10,7 @@
       "title": "Elegir un artículo",
       "subtitle": "Tagħżel xi ħaġa: at a clothes shop",
       "intro": "Elegir lo que quieres por color y talla.",
+      "speakers": ["🙋‍♀️","🧑‍💼"],
       "dialogue": [
         {
           "mt": "Skużani, qed infittex qmis ħamra.",
@@ -647,6 +648,7 @@
         {
           "mt": "dublett",
           "en": "falda",
+          "iconImg": "dublett.png",
           "icon": "🩱"
         },
         {
@@ -716,27 +718,27 @@
         {
           "mt": "kbir",
           "en": "grande (m)",
-          "icon": "🔲"
+          "icon": "🐘"
         },
         {
           "mt": "żgħir",
           "en": "pequeño (m)",
-          "icon": "🔹"
+          "icon": "🐭"
         },
         {
           "mt": "medju",
           "en": "mediano",
-          "icon": "📐"
+          "icon": "🐕"
         },
         {
           "mt": "twil",
           "en": "largo / alto (m)",
-          "icon": "📏"
+          "icon": "🦒"
         },
         {
           "mt": "qasir",
           "en": "corto (m)",
-          "icon": "📌"
+          "icon": "🐧"
         }
       ],
       "exercises": [
@@ -1031,6 +1033,7 @@
             {
               "mt": "dublett",
               "en": "falda",
+              "iconImg": "dublett.png",
               "icon": "🩱"
             },
             {
@@ -1062,27 +1065,27 @@
             {
               "mt": "kbir",
               "en": "grande (m)",
-              "icon": "🔲"
+              "icon": "🐘"
             },
             {
               "mt": "żgħir",
               "en": "pequeño (m)",
-              "icon": "🔹"
+              "icon": "🐭"
             },
             {
               "mt": "medju",
               "en": "mediano",
-              "icon": "📐"
+              "icon": "🐕"
             },
             {
               "mt": "twil",
               "en": "largo / alto (m)",
-              "icon": "📏"
+              "icon": "🦒"
             },
             {
               "mt": "qasir",
               "en": "corto (m)",
-              "icon": "📌"
+              "icon": "🐧"
             }
           ],
           "icon": "📏"

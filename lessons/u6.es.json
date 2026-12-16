@@ -10,6 +10,7 @@
       "title": "Mi día",
       "subtitle": "Il-ġurnata tiegħi: a daily routine",
       "intro": "Un breve recorrido por un día ordinario.",
+      "speakers": ["🧑","👩"],
       "dialogue": [
         {
           "mt": "X'tagħmel filgħodu?",
@@ -648,12 +649,12 @@
             {
               "mt": "Mur",
               "en": "Ve / Ir",
-              "icon": "🚶"
+              "icon": "➡️"
             },
             {
               "mt": "Ejja",
               "en": "Ven / Venir",
-              "icon": "🫷"
+              "icon": "🫴"
             },
             {
               "mt": "Iekol",
@@ -678,7 +679,7 @@
             {
               "mt": "Imxi",
               "en": "Camina / Caminar",
-              "icon": "🦶"
+              "icon": "🚶"
             },
             {
               "mt": "Iġri",
@@ -693,7 +694,7 @@
             {
               "mt": "Qum",
               "en": "Levántate / Levantarse",
-              "icon": "⬆️"
+              "icon": "🧍"
             },
             {
               "mt": "Iftaħ",

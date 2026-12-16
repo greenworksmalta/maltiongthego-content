@@ -9,6 +9,7 @@
       "title": "My day",
       "subtitle": "Il-ġurnata tiegħi: a daily routine",
       "intro": "A short run through an ordinary day.",
+      "speakers": ["🧑","👩"],
       "dialogue": [
         {
           "mt": "X'tagħmel filgħodu?",
@@ -52,13 +53,13 @@
           "singular": "Mur",
           "plural": "Morru",
           "en": "Go",
-          "icon": "🚶"
+          "icon": "➡️"
         },
         {
           "singular": "Ejja",
           "plural": "Ejjew",
           "en": "Come",
-          "icon": "🫷"
+          "icon": "🫴"
         },
         {
           "singular": "Iekol",
@@ -88,7 +89,7 @@
           "singular": "Imxi",
           "plural": "Imxu",
           "en": "Walk",
-          "icon": "🦶"
+          "icon": "🚶"
         },
         {
           "singular": "Iġri",
@@ -106,7 +107,7 @@
           "singular": "Qum",
           "plural": "Qumu",
           "en": "Get up",
-          "icon": "⬆️"
+          "icon": "🧍"
         },
         {
           "singular": "Iftaħ",
@@ -660,12 +661,12 @@
             {
               "mt": "Mur",
               "en": "Go",
-              "icon": "🚶"
+              "icon": "➡️"
             },
             {
               "mt": "Ejja",
               "en": "Come",
-              "icon": "🫷"
+              "icon": "🫴"
             },
             {
               "mt": "Iekol",
@@ -690,7 +691,7 @@
             {
               "mt": "Imxi",
               "en": "Walk",
-              "icon": "🦶"
+              "icon": "🚶"
             },
             {
               "mt": "Iġri",
@@ -705,7 +706,7 @@
             {
               "mt": "Qum",
               "en": "Get up",
-              "icon": "⬆️"
+              "icon": "🧍"
             },
             {
               "mt": "Iftaħ",

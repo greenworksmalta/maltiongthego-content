@@ -10,6 +10,7 @@
       "title": "Cómo orientarte",
       "subtitle": "Mitluf?: pedir indicaciones",
       "intro": "Preguntarle a un transeúnte cómo llegar a algún lugar.",
+      "speakers": ["🙋","👵"],
       "dialogue": [
         {
           "mt": "Skużi, fejn hu l-bank?",
@@ -89,7 +90,7 @@
           "en": "¿De quién?",
           "example": "Ta' min hi din il-borża?",
           "example_en": "¿De quién es esta bolsa?",
-          "icon": "🔑"
+          "icon": "❓"
         },
         {
           "mt": "Kif?",
@@ -161,7 +162,7 @@
         {
           "mt": "Skużani",
           "en": "Lo siento / Disculpe",
-          "icon": "🙏"
+          "icon": "🙇"
         },
         {
           "mt": "Lemin",
@@ -216,12 +217,12 @@
         {
           "mt": "Wara dak",
           "en": "Después de eso",
-          "icon": "➡️"
+          "icon": "⏭️"
         },
         {
           "mt": "Aqsam it-triq",
           "en": "Cruza la calle",
-          "icon": "🛤️"
+          "icon": "🚸"
         },
         {
           "mt": "Faċċata ta'",
@@ -246,14 +247,15 @@
         {
           "mt": "L-ewwel kantuniera",
           "en": "La primera esquina",
-          "icon": "🔀"
+          "icon": "1️⃣"
         },
         {
           "mt": "It-tieni dawra",
           "en": "La segunda vuelta",
-          "icon": "🔀"
+          "icon": "2️⃣"
         }
       ],
+      "speakers": ["🙋","👴"],
       "dialogue": [
         {
           "mt": "Skużani — fejn hu l-bank l-aktar viċin?",
@@ -468,7 +470,7 @@
             {
               "mt": "Ta' min?",
               "en": "¿De quién?",
-              "icon": "🔑"
+              "icon": "❓"
             },
             {
               "mt": "Kif?",
@@ -484,7 +486,7 @@
             {
               "mt": "Skużani",
               "en": "Lo siento / Disculpe",
-              "icon": "🙏"
+              "icon": "🙇"
             },
             {
               "mt": "Lemin",
@@ -539,12 +541,12 @@
             {
               "mt": "Wara dak",
               "en": "Después de eso",
-              "icon": "➡️"
+              "icon": "⏭️"
             },
             {
               "mt": "Aqsam it-triq",
               "en": "Cruza la calle",
-              "icon": "🛤️"
+              "icon": "🚸"
             },
             {
               "mt": "Faċċata ta'",
@@ -569,12 +571,12 @@
             {
               "mt": "L-ewwel kantuniera",
               "en": "La primera esquina",
-              "icon": "🔀"
+              "icon": "1️⃣"
             },
             {
               "mt": "It-tieni dawra",
               "en": "La segunda vuelta",
-              "icon": "🔀"
+              "icon": "2️⃣"
             }
           ],
           "icon": "🗺️"

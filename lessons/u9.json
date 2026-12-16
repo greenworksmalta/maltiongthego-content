@@ -9,6 +9,7 @@
       "title": "At the shop",
       "subtitle": "Fil-ħanut: buying a few things",
       "intro": "Buying fruit, veg and bread at a local shop.",
+      "speakers": ["🧑‍🌾","🙋‍♀️"],
       "dialogue": [
         {
           "mt": "Bonġu, x'tixtieq?",
@@ -56,7 +57,7 @@
         {
           "mt": "ġroċerija",
           "en": "grocer's",
-          "icon": "🛍️"
+          "icon": "🥫"
         },
         {
           "mt": "forn",
@@ -264,7 +265,7 @@
         {
           "mt": "Kemm jiswa?",
           "en": "How much does it cost?",
-          "icon": "💶"
+          "icon": "🏷️"
         },
         {
           "mt": "Kemm huma?",
@@ -427,7 +428,7 @@
             {
               "mt": "ġroċerija",
               "en": "grocer's",
-              "icon": "🛍️"
+              "icon": "🥫"
             },
             {
               "mt": "forn",
@@ -539,7 +540,7 @@
             {
               "mt": "Kemm jiswa?",
               "en": "How much does it cost?",
-              "icon": "💶"
+              "icon": "🏷️"
             },
             {
               "mt": "Kemm huma?",

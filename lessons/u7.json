@@ -9,6 +9,7 @@
       "title": "Finding your way",
       "subtitle": "Mitluf?: asking for directions",
       "intro": "Asking a passer-by how to get somewhere.",
+      "speakers": ["🙋","👵"],
       "dialogue": [
         {
           "mt": "Skużi, fejn hu l-bank?",
@@ -86,7 +87,7 @@
         {
           "mt": "Ta' min?",
           "en": "Whose?",
-          "icon": "🔑",
+          "icon": "❓",
           "example": "Ta' min hi din il-borża?",
           "example_en": "Whose bag is this?"
         },
@@ -160,7 +161,7 @@
         {
           "mt": "Skużani",
           "en": "Sorry / Excuse me",
-          "icon": "🙏"
+          "icon": "🙇"
         },
         {
           "mt": "Lemin",
@@ -215,12 +216,12 @@
         {
           "mt": "Wara dak",
           "en": "After that",
-          "icon": "➡️"
+          "icon": "⏭️"
         },
         {
           "mt": "Aqsam it-triq",
           "en": "Cross the road",
-          "icon": "🛤️"
+          "icon": "🚸"
         },
         {
           "mt": "Faċċata ta'",
@@ -245,14 +246,15 @@
         {
           "mt": "L-ewwel kantuniera",
           "en": "The first corner",
-          "icon": "🔀"
+          "icon": "1️⃣"
         },
         {
           "mt": "It-tieni dawra",
           "en": "The second turn",
-          "icon": "🔀"
+          "icon": "2️⃣"
         }
       ],
+      "speakers": ["🙋","👴"],
       "dialogue": [
         {
           "mt": "Skużani — fejn hu l-bank l-aktar viċin?",
@@ -476,7 +478,7 @@
             {
               "mt": "Ta' min?",
               "en": "Whose?",
-              "icon": "🔑"
+              "icon": "❓"
             },
             {
               "mt": "Kif?",
@@ -492,7 +494,7 @@
             {
               "mt": "Skużani",
               "en": "Sorry / Excuse me",
-              "icon": "🙏"
+              "icon": "🙇"
             },
             {
               "mt": "Lemin",
@@ -547,12 +549,12 @@
             {
               "mt": "Wara dak",
               "en": "After that",
-              "icon": "➡️"
+              "icon": "⏭️"
             },
             {
               "mt": "Aqsam it-triq",
               "en": "Cross the road",
-              "icon": "🛤️"
+              "icon": "🚸"
             },
             {
               "mt": "Faċċata ta'",
@@ -577,12 +579,12 @@
             {
               "mt": "L-ewwel kantuniera",
               "en": "The first corner",
-              "icon": "🔀"
+              "icon": "1️⃣"
             },
             {
               "mt": "It-tieni dawra",
               "en": "The second turn",
-              "icon": "🔀"
+              "icon": "2️⃣"
             }
           ]
         }

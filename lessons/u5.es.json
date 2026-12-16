@@ -10,6 +10,7 @@
       "title": "Hablar de la familia",
       "subtitle": "Nitkellmu fuq il-familja",
       "intro": "Una charla rápida sobre quién forma parte de tu familia.",
+      "speakers": ["👩","🧔"],
       "dialogue": [
         {
           "mt": "Għandek familja kbira?",
@@ -91,6 +92,7 @@
           "icon": "👫"
         }
       ],
+      "speakers": ["🧑","👩"],
       "dialogue": [
         {
           "mt": "Jien naqra ktieb kuljum.",
@@ -474,17 +476,17 @@
         {
           "mt": "Iben",
           "en": "Hijo",
-          "icon": "👶"
+          "icon": "👦"
         },
         {
           "mt": "Bint",
           "en": "Hija",
-          "icon": "👶"
+          "icon": "👧"
         },
         {
           "mt": "Ulied",
           "en": "Hijos / Niños",
-          "icon": "👧‍👦"
+          "icon": "🧒"
         },
         {
           "mt": "Nannu",
@@ -1130,17 +1132,17 @@
             {
               "mt": "Iben",
               "en": "Hijo",
-              "icon": "👶"
+              "icon": "👦"
             },
             {
               "mt": "Bint",
               "en": "Hija",
-              "icon": "👶"
+              "icon": "👧"
             },
             {
               "mt": "Ulied",
               "en": "Hijos / Niños",
-              "icon": "👧‍👦"
+              "icon": "🧒"
             },
             {
               "mt": "Nannu",

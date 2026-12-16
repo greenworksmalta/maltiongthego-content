@@ -9,6 +9,7 @@
       "title": "At the café",
       "subtitle": "Fil-kafetterija: ordering a drink and a bite",
       "intro": "Mary and Joseph stop for a coffee. Listen to how they order.",
+      "speakers": ["🧑‍🍳","🙋"],
       "dialogue": [
         {
           "mt": "Bonġu! X'se tieħu?",
@@ -81,6 +82,7 @@
         {
           "mt": "flixkun ilma",
           "en": "a bottle of water",
+          "iconImg": "flixkun-ilma.png",
           "icon": "🍶"
         },
         {
@@ -182,11 +184,13 @@
         {
           "mt": "ftira",
           "en": "Maltese flatbread",
+          "iconImg": "ftira.png",
           "icon": "🫓"
         },
         {
           "mt": "pastizz",
           "en": "pastizz (savoury pastry)",
+          "iconImg": "pastizz.jpg",
           "icon": "🥟"
         },
         {
@@ -278,7 +282,7 @@
         {
           "mt": "Għalija…",
           "en": "For me…",
-          "icon": "🫵"
+          "icon": "🙋"
         },
         {
           "mt": "X'se tieħu?",
@@ -288,7 +292,7 @@
         {
           "mt": "Kemm jiswa?",
           "en": "How much does it cost?",
-          "icon": "💶"
+          "icon": "🏷️"
         },
         {
           "mt": "Il-kont, jekk jogħġbok",
@@ -451,6 +455,7 @@
             {
               "mt": "flixkun ilma",
               "en": "a bottle of water",
+              "iconImg": "flixkun-ilma.png",
               "icon": "🍶"
             },
             {
@@ -487,11 +492,13 @@
             {
               "mt": "ftira",
               "en": "Maltese flatbread",
+              "iconImg": "ftira.png",
               "icon": "🫓"
             },
             {
               "mt": "pastizz",
               "en": "pastizz (savoury pastry)",
+              "iconImg": "pastizz.jpg",
               "icon": "🥟"
             },
             {
@@ -548,7 +555,7 @@
             {
               "mt": "Għalija…",
               "en": "For me…",
-              "icon": "🫵"
+              "icon": "🙋"
             },
             {
               "mt": "X'se tieħu?",
@@ -558,7 +565,7 @@
             {
               "mt": "Kemm jiswa?",
               "en": "How much does it cost?",
-              "icon": "💶"
+              "icon": "🏷️"
             },
             {
               "mt": "Il-kont, jekk jogħġbok",

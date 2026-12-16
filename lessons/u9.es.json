@@ -10,6 +10,7 @@
       "title": "En la tienda",
       "subtitle": "Fil-ħanut: comprar algunas cosas",
       "intro": "Comprando frutas, verduras y pan en una tienda local.",
+      "speakers": ["🧑‍🌾","🙋‍♀️"],
       "dialogue": [
         {
           "mt": "Bonġu, x'tixtieq?",
@@ -57,7 +58,7 @@
         {
           "mt": "ġroċerija",
           "en": "abarrotes",
-          "icon": "🛍️"
+          "icon": "🥫"
         },
         {
           "mt": "forn",
@@ -265,7 +266,7 @@
         {
           "mt": "Kemm jiswa?",
           "en": "¿Cuánto cuesta?",
-          "icon": "💶"
+          "icon": "🏷️"
         },
         {
           "mt": "Kemm huma?",
@@ -427,7 +428,7 @@
             {
               "mt": "ġroċerija",
               "en": "abarrotes",
-              "icon": "🛍️"
+              "icon": "🥫"
             },
             {
               "mt": "forn",
@@ -539,7 +540,7 @@
             {
               "mt": "Kemm jiswa?",
               "en": "¿Cuánto cuesta?",
-              "icon": "💶"
+              "icon": "🏷️"
             },
             {
               "mt": "Kemm huma?",

@@ -14,6 +14,7 @@
         {
           "mt": "ir-ras",
           "en": "la cabeza",
+          "iconImg": "ras.png",
           "icon": "🧠",
           "note": "Uġigħ ta' ras, dolor de cabeza, es la frase que más vas a necesitar."
         },
@@ -44,6 +45,7 @@
         {
           "mt": "ix-xagħar",
           "en": "el pelo",
+          "iconImg": "xaghar.png",
           "icon": "🦳",
           "note": "Una sola palabra para todo el pelo, no para contar cabellos."
         },
@@ -234,7 +236,7 @@
         {
           "mt": "is-sogħla",
           "en": "la tos",
-          "icon": "😶‍🌫️",
+          "icon": "😷",
           "note": "Toser es nisgħol."
         },
         {
@@ -264,13 +266,13 @@
         {
           "mt": "l-ispiżerija",
           "en": "la farmacia",
-          "icon": "💊",
+          "icon": "⚕️",
           "note": "Lleva l- con una i de apoyo. Los domingos abren por turnos entre los pueblos."
         },
         {
           "mt": "il-mediċina",
           "en": "el medicamento",
-          "icon": "🧪",
+          "icon": "💊",
           "note": "En el habla de cada día también se dice duwa."
         },
         {
@@ -351,6 +353,7 @@
       "title": "En la farmacia · una charla",
       "subtitle": "Mary cuenta lo que le pasa y la mandan a casa a descansar",
       "intro": "Cada pueblo maltés tiene su farmacia, y el farmacéutico suele ser la primera persona a quien preguntas. Fíjate en għandi: lleva casi todos los síntomas de esta conversación.",
+      "speakers": ["🧑‍⚕️","🤒"],
       "dialogue": [
         {
           "mt": "Bonġu, kif nista' ngħinek?",
@@ -618,6 +621,7 @@
             {
               "mt": "ir-ras",
               "en": "la cabeza",
+              "iconImg": "ras.png",
               "icon": "🧠",
               "note": "Uġigħ ta' ras, dolor de cabeza, es la frase que más vas a necesitar."
             },
@@ -648,6 +652,7 @@
             {
               "mt": "ix-xagħar",
               "en": "el pelo",
+              "iconImg": "xaghar.png",
               "icon": "🦳",
               "note": "Una sola palabra para todo el pelo, no para contar cabellos."
             },
@@ -743,7 +748,7 @@
             {
               "mt": "is-sogħla",
               "en": "la tos",
-              "icon": "😶‍🌫️",
+              "icon": "😷",
               "note": "Toser es nisgħol."
             },
             {
@@ -773,13 +778,13 @@
             {
               "mt": "l-ispiżerija",
               "en": "la farmacia",
-              "icon": "💊",
+              "icon": "⚕️",
               "note": "Lleva l- con una i de apoyo. Los domingos abren por turnos entre los pueblos."
             },
             {
               "mt": "il-mediċina",
               "en": "el medicamento",
-              "icon": "🧪",
+              "icon": "💊",
               "note": "En el habla de cada día también se dice duwa."
             },
             {
